@@ -515,6 +515,7 @@ export default function App() {
 
       <footer className="text-center text-white/20 text-xs py-8">
         AI ATS Analyzer · Built with Claude · Results are AI-generated suggestions
+        Copyright © 2026 Divyansh Singh. All rights reserved.
       </footer>
     </div>
   );
